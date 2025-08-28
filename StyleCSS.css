@@ -1,0 +1,30 @@
+/* global css */
+*{
+    font-size= 36px;
+    font-weight= 500;
+}
+
+/* external css */
+h3{
+    color:cornflowerblue;
+}
+
+/* element selector */
+h4{
+    color:palevioletred;
+}
+
+/*class selector */
+.myclass{
+    color:coral;
+}
+
+/* id selector */
+#myid{
+    color:blueviolet;
+}
+
+/* group selector */
+h5,p{
+    color:crimson;
+}
